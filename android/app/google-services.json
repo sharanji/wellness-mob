@@ -1,0 +1,49 @@
+{
+    "project_info": {
+        "project_number": "1020750557862",
+        "firebase_url": "https://rugood-6032a-default-rtdb.asia-southeast1.firebasedatabase.app",
+        "project_id": "rugood-6082a",
+        "storage_bucket": "rugood-6082a.appspot.com"
+    },
+    "client": [{
+        "client_info": {
+            "mobilesdk_app_id": "1:1020750557862:android:a7d75eb9804dce9de4ba67",
+            "android_client_info": {
+                "package_name": "com.example.rugood"
+            }
+        },
+        "oauth_client": [{
+                "client_id": "1020750557862-d142gul6fhonmupl773k65ull02rtl3n.apps.googleusercontent.com",
+                "client_type": 1,
+                "android_info": {
+                    "package_name": "com.example.rugood",
+                    "certificate_hash": "0493443393274dgb6254729202243asfgf"
+                }
+            },
+            {
+                "client_id": "1020750557862-266538g2bqokgu35b2jgm482asvgmndl.apps.googleusercontent.com",
+                "client_type": 3
+            }
+        ],
+        "api_key": [{
+            "current_key": "AIzaSyAZxK1wviaZXxWrasXD2E8XlMWxM4H0buw"
+        }],
+        "services": {
+            "appinvite_service": {
+                "other_platform_oauth_client": [{
+                        "client_id": "1020750557862-266538g2bqokgu35b2jgm482asvgmndl.apps.googleusercontent.com",
+                        "client_type": 3
+                    },
+                    {
+                        "client_id": "1020750557862-5gjq9rq1ag4f24179v5fvjn0cbhm8ud0.apps.googleusercontent.com",
+                        "client_type": 2,
+                        "ios_info": {
+                            "bundle_id": "com.imok.rugood"
+                        }
+                    }
+                ]
+            }
+        }
+    }],
+    "configuration_version": "1"
+}
